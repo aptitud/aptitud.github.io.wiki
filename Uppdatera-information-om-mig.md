@@ -15,6 +15,24 @@ Det är bara 3 enklas saker du **måste** ange eller så kommer du se konstig ut
 * **desc** - en kort klatchig beskrivning om dig. Inte för lång dock. Typ 50 ord
 
 ## Tjänster och kontakter
-Förutom sakerna ovan kan du lägga till ett antal tjänster där folk kan hitta dig, läsa mer om dig eller förundras över dina vackra bilder. Du *måste* inte lägga till dessa men 
+Förutom sakerna ovan kan du lägga till ett antal tjänster där folk kan hitta dig, läsa mer om dig eller förundras över dina vackra bilder. Du *måste* inte lägga till dessa men det ger så klart en bättre bild av hela dig. 
 
+Här är en lista av de saker som du kan lägga till:
+* **twitter** - ": "per_jansson",
+    "phone": "0702-662106",
+    "github": "perjansson",
+    "blog": "http://thecuriousdeveloper.com"
+}, {
+    "img": "marcusn.jpg",
+    "name": "Marcus Nylander",
+    "desc": "Driven mjukvarusnickare, med mångårig erfarenhet, som brinner för arkitektur och kvalitet i utvecklingsprocessen. Gift, flerbarnsförälder, med lust för vintersport och TV-spel."
+}, {
+    "img": "marham.jpg",
+    "name": "Marcus Hammarberg",
+    "desc": "Coach med agilt/lean fokus och stark koppling till det praktiska. .NET / JavaScript utvecklare i botten. Motto: Få agile att fungera i praktiken! Gift, 3 barn, bor i Indonesien. Känd från TV",
+    "twitter": "marcusoftnet",
+    "github": "marcusoftnet",
+    "blog": "http://www.marcusoft.net",
 ## Övriga
+
+## Vad kan gå fel?

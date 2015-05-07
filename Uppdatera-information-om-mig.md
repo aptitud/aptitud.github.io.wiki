@@ -9,10 +9,12 @@ Informationen om varje medarbetare som visas styrs från enda fil som heter [fel
 5. Klicka på "Commit changes" och ca 1 min senare är dina ändringar live på www.aptitud.se
 
 ## Basinformation
-Följande saker måste du se till att det är korrekta:
+Det är bara 3 enklas saker du **måste** ange eller så kommer du se konstig ut på sidan:
 * **name** - ditt namn. Notera att det används för att bygga ihop din email adress så stava rätt. Själv klart kan du använda ÅÄÖ och så. T.ex. Magnus Hübner kommer att bli magnus.hubner@ vårt företagsnamn .se och Håkan Alexander blir hakan.alexander. 
-* **img** - namnet på din bildfil. Använd de 3 första bokstäverna i ditt för och efternamn. Marcus Hammarberg blir marham.jpg. Se till att ta en bild eller du får ha "the dreadded troll" som ansikte... How's that for peer pressure :P 
+* **img** - namnet på din bildfil. Använd de 3 första bokstäverna i ditt för och efternamn. Marcus Hammarberg blir marham.jpg. Se till att ta en bild eller du får ha "the dreaded troll" som ansikte... How's that for peer pressure :P 
+* **desc** - en kort klatchig beskrivning om dig. Inte för lång dock. Typ 50 ord
 
 ## Tjänster och kontakter
+Förutom sakerna ovan kan du lägga till ett antal tjänster där folk kan hitta dig, läsa mer om dig eller förundras över dina vackra bilder. Du *måste* inte lägga till dessa men 
 
 ## Övriga

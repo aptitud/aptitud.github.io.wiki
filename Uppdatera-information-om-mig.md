@@ -48,6 +48,13 @@ Här är ett helt exempel för en uppmärksamhetstörstande konsult
 ```
 **Notera** det lilla kommat i slutet av de två första tjänsterna. Det är visar att det kommer mera och måste vara med. Det behöver *inte* vara med för sista raden. Igen är det enklast att kopiera från någon.
 
+### Lägga till en ny tjänst
+Så vill om jag lägga ut en länk till min Facebook gör jag följande:
+1. Gå till http://fortawesome.github.io/Font-Awesome/icons/#brand
+2. Sök efter "Facebook" på sidan och inse att det är "facebook" med bara små bokstäver och inget annat. För Facebook, det kan vara annorlunda för andra tjänster
+3. Lägg till (se ovan) en ny rad, längst ner, bland dina tjänster som ser ut så här ```{ "name" : "facebook",     "url" : "https://www.facebook.com/marcusoft.net/" }```
+4. Glöm inte att lägga till det lilla kommat i slutet på raden **innan** din Facebook-rad, eftersom det nu "kommer mera"
+
 ## Ett fullt exempel
 Här är ett fullt exempel på som du kan utgå ifrån
 ```javascript

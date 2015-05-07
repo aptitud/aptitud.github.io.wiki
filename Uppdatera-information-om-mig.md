@@ -52,6 +52,7 @@ Här är ett helt exempel för en uppmärksamhetstörstande konsult
 
 ### Lägga till en ny tjänst
 Så vill om jag lägga ut en länk till min Facebook gör jag följande:
+
 1. Gå till http://fortawesome.github.io/Font-Awesome/icons/#brand
 1. Sök efter "Facebook" på sidan och inse att det är "facebook" med bara små bokstäver och inget annat. För Facebook, det kan vara annorlunda för andra tjänster
 1. Lägg till (se ovan) en ny rad, längst ner, bland dina tjänster som ser ut så här ```{ "name" : "facebook",     "url" : "https://www.facebook.com/marcusoft.net/" }```

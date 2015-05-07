@@ -14,6 +14,8 @@ Det är bara 3 enklas saker du **måste** ange eller så kommer du se konstig ut
 * **img** - namnet på din bildfil. Använd de 3 första bokstäverna i ditt för och efternamn. Marcus Hammarberg blir marham.jpg. Se till att ta en bild eller du får ha "the dreaded troll" som ansikte... How's that for peer pressure :P 
 * **desc** - en kort klatchig beskrivning om dig. Inte för lång dock. Typ 50 ord
 
+Det är allt du behöver göra. Det är över nu. Eller ...?
+
 ## Tjänster och kontakter
 Förutom sakerna ovan kan du lägga till ett antal tjänster där folk kan hitta dig, läsa mer om dig eller förundras över dina vackra bilder. Du *måste* inte lägga till dessa men det ger så klart en bättre bild av hela dig. 
 
@@ -51,9 +53,9 @@ Här är ett helt exempel för en uppmärksamhetstörstande konsult
 ### Lägga till en ny tjänst
 Så vill om jag lägga ut en länk till min Facebook gör jag följande:
 1. Gå till http://fortawesome.github.io/Font-Awesome/icons/#brand
-2. Sök efter "Facebook" på sidan och inse att det är "facebook" med bara små bokstäver och inget annat. För Facebook, det kan vara annorlunda för andra tjänster
-3. Lägg till (se ovan) en ny rad, längst ner, bland dina tjänster som ser ut så här ```{ "name" : "facebook",     "url" : "https://www.facebook.com/marcusoft.net/" }```
-4. Glöm inte att lägga till det lilla kommat i slutet på raden **innan** din Facebook-rad, eftersom det nu "kommer mera"
+1. Sök efter "Facebook" på sidan och inse att det är "facebook" med bara små bokstäver och inget annat. För Facebook, det kan vara annorlunda för andra tjänster
+1. Lägg till (se ovan) en ny rad, längst ner, bland dina tjänster som ser ut så här ```{ "name" : "facebook",     "url" : "https://www.facebook.com/marcusoft.net/" }```
+1. Glöm inte att lägga till det lilla kommat i slutet på raden **innan** din Facebook-rad, eftersom det nu "kommer mera"
 
 ## Ett fullt exempel
 Här är ett fullt exempel på som du kan utgå ifrån

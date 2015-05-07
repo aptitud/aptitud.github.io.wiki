@@ -20,17 +20,15 @@ Det är allt du behöver göra. Det är över nu. Eller ...?
 Förutom sakerna ovan kan du lägga till ett antal tjänster där folk kan hitta dig, läsa mer om dig eller förundras över dina vackra bilder. Du *måste* inte lägga till dessa men det ger så klart en bättre bild av hela dig. 
 
 Här är en lista av de saker som du kan lägga till:
-* **twitter** - ditt twitter handle, utan @. T.ex per_jansson eller marcusoftnet
 * **phone** - ditt telefon nummer. Inga space eller sånt, bara 07xx-1234567
-* **blog** - URL till din blog. T.ex. http://thecuriousdeveloper.com
-* **github** - namnet på din github användare. T.ex. perjansson eller hugohaggmark. 
+* **blog** - URL till din blog. T.ex. http://thecuriousdeveloper.com 
 
 ## Övriga
 Eftersom vi alla är olika och håller till på olika ställen finns också möjlighet att fritt lägga till länkar till vilken tjänst som helst (nästan). Vi supportar [följande tjänster](http://fortawesome.github.io/Font-Awesome/icons/#brand).
 
-Eftersom detta är friare så är det lite klurigare att lägga till men jag ska hålla dig i handen. Var inte orolig. Dessa tjänster finns i en lista (eller array) som heter others. Om den är tom ser den ut så här
+Eftersom detta är friare så är det lite klurigare att lägga till men jag ska hålla dig i handen. Var inte orolig. Dessa tjänster finns i en lista (eller array) som heter services. Om den är helt tom ser den ut så här
 ```javascript
-"others" : []
+"services" : []
 ```
 
 Inom [ och ] listar du alla de tjänster som du vill visa. Varje tjänst måste ha ett namn och en url definierad. Så här ser en tjänst ut:
@@ -42,13 +40,15 @@ Det som du anger som "name" är viktigt. Det måste vara exakt som det är angiv
 
 Här är ett helt exempel för en uppmärksamhetstörstande konsult
 ```javascript
-"others" : [
-   { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" },
-   { "name" : "stack-overflow", "url" : "http://stackoverflow.com/users/314670/marcus-hammarberg" },
-   { "name" : "slideshare",     "url" : "http://slideshare.net/marcusoftnet/" }
+"services" : [
+        { "name" : "twitter",        "url" : "http://twitter.com/marcusoftnet" },
+        { "name" : "github",         "url" : "http://github.com/marcusoftnet" },
+        { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" },
+        { "name" : "stack-overflow", "url" : "http://stackoverflow.com/users/314670/marcus-hammarberg" },
+        { "name" : "slideshare",     "url" : "http://slideshare.net/marcusoftnet/" }
 ]
 ```
-**Notera** det lilla kommat i slutet av de två första tjänsterna. Det är visar att det kommer mera och måste vara med. Det behöver *inte* vara med för sista raden. Igen är det enklast att kopiera från någon.
+**Notera** det lilla kommat i slutet av de första raderna. Det visar att det kommer mera och det kommat måste vara med. Det behöver *inte* vara med för sista raden. Igen är det enklast att kopiera hela listan från någon.
 
 ### Lägga till en ny tjänst
 Så vill om jag lägga ut en länk till min Facebook gör jag följande:
@@ -65,11 +65,11 @@ Här är ett fullt exempel på som du kan utgå ifrån
     "img": "marham.jpg",
     "name": "Marcus Hammarberg",
     "desc": "Coach med agilt/lean fokus och stark koppling till det praktiska. .NET / JavaScript utvecklare i botten. Motto: Få agile att fungera i praktiken! Gift, 3 barn, bor i Indonesien. Känd från TV",
-    "phone" : "0768-1234567",
-    "twitter": "marcusoftnet",
-    "github": "marcusoftnet",
-    "blog": "http://www.marcusoft.net",
-    "others" : [
+    "blog": "http://www.marcusoft.net",   
+    "phone": "0768-1234567",
+    "services" : [
+        { "name" : "twitter",        "url" : "http://twitter.com/marcusoftnet" },
+        { "name" : "github",         "url" : "http://github.com/marcusoftnet" },
         { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" },
         { "name" : "stack-overflow", "url" : "http://stackoverflow.com/users/314670/marcus-hammarberg" },
         { "name" : "slideshare",     "url" : "http://slideshare.net/marcusoftnet/" }

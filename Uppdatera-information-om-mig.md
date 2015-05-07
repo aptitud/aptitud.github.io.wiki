@@ -18,21 +18,50 @@ Det är bara 3 enklas saker du **måste** ange eller så kommer du se konstig ut
 Förutom sakerna ovan kan du lägga till ett antal tjänster där folk kan hitta dig, läsa mer om dig eller förundras över dina vackra bilder. Du *måste* inte lägga till dessa men det ger så klart en bättre bild av hela dig. 
 
 Här är en lista av de saker som du kan lägga till:
-* **twitter** - ": "per_jansson",
-    "phone": "0702-662106",
-    "github": "perjansson",
-    "blog": "http://thecuriousdeveloper.com"
-}, {
-    "img": "marcusn.jpg",
-    "name": "Marcus Nylander",
-    "desc": "Driven mjukvarusnickare, med mångårig erfarenhet, som brinner för arkitektur och kvalitet i utvecklingsprocessen. Gift, flerbarnsförälder, med lust för vintersport och TV-spel."
-}, {
+* **twitter** - ditt twitter handle, utan @. T.ex per_jansson eller marcusoftnet
+* **phone** - ditt telefon nummer. Inga space eller sånt, bara 07xx-1234567
+* **blog** - URL till din blog. T.ex. http://thecuriousdeveloper.com
+* **github** - namnet på din github användare. T.ex. perjansson eller hugohaggmark. 
+
+## Övriga
+Eftersom vi alla är olika och håller till på olika ställen finns också möjlighet att fritt lägga till länkar till vilken tjänst som helst (nästan). Vi supportar [följande tjänster](http://fortawesome.github.io/Font-Awesome/icons/#brand).
+
+Eftersom detta är friare så är det lite klurigare att lägga till men jag ska hålla dig i handen. Var inte orolig. Dessa tjänster finns i en lista (eller array) som heter others. Om den är tom ser den ut så här
+```javascript
+"others" : []
+```
+
+Inom [ och ] listar du alla de tjänster som du vill visa. Varje tjänst måste ha ett namn och en url definierad. Så här ser en tjänst ut:
+```javascript
+        { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" }
+```
+
+Det som du anger som "name" är viktigt. Det måste vara exakt som det är angivet på http://fortawesome.github.io/Font-Awesome/icons/#brand för vi använder det namnet för att hitta ikonen för tjänsten. 
+
+Här är ett helt exempel för en uppmärksamhetstörstande konsult
+```javascript
+    "others" : [
+            { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" },
+            { "name" : "stack-overflow", "url" : "http://stackoverflow.com/users/314670/marcus-hammarberg" },
+            { "name" : "slideshare",     "url" : "http://slideshare.net/marcusoftnet/" }
+        ]
+```
+**Notera** det lilla kommat i slutet av de två första tjänsterna. Det är visar att det kommer mera och måste vara med. Det behöver *inte* vara med för sista raden. Igen är det enklast att kopiera från någon.
+
+## Ett fullt exempel
+Här är ett fullt exempel på som du kan utgå ifrån
+```javascript
+{
     "img": "marham.jpg",
     "name": "Marcus Hammarberg",
     "desc": "Coach med agilt/lean fokus och stark koppling till det praktiska. .NET / JavaScript utvecklare i botten. Motto: Få agile att fungera i praktiken! Gift, 3 barn, bor i Indonesien. Känd från TV",
     "twitter": "marcusoftnet",
     "github": "marcusoftnet",
     "blog": "http://www.marcusoft.net",
-## Övriga
-
-## Vad kan gå fel?
+    "others" : [
+        { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" },
+        { "name" : "stack-overflow", "url" : "http://stackoverflow.com/users/314670/marcus-hammarberg" },
+        { "name" : "slideshare",     "url" : "http://slideshare.net/marcusoftnet/" }
+    ]
+}
+```

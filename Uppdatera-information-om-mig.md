@@ -33,18 +33,18 @@ Eftersom detta är friare så är det lite klurigare att lägga till men jag ska
 
 Inom [ och ] listar du alla de tjänster som du vill visa. Varje tjänst måste ha ett namn och en url definierad. Så här ser en tjänst ut:
 ```javascript
-        { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" }
+{ "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" }
 ```
 
 Det som du anger som "name" är viktigt. Det måste vara exakt som det är angivet på http://fortawesome.github.io/Font-Awesome/icons/#brand för vi använder det namnet för att hitta ikonen för tjänsten. 
 
 Här är ett helt exempel för en uppmärksamhetstörstande konsult
 ```javascript
-    "others" : [
-            { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" },
-            { "name" : "stack-overflow", "url" : "http://stackoverflow.com/users/314670/marcus-hammarberg" },
-            { "name" : "slideshare",     "url" : "http://slideshare.net/marcusoftnet/" }
-        ]
+"others" : [
+   { "name" : "linkedin",       "url" : "https://se.linkedin.com/in/marcushammarberg" },
+   { "name" : "stack-overflow", "url" : "http://stackoverflow.com/users/314670/marcus-hammarberg" },
+   { "name" : "slideshare",     "url" : "http://slideshare.net/marcusoftnet/" }
+]
 ```
 **Notera** det lilla kommat i slutet av de två första tjänsterna. Det är visar att det kommer mera och måste vara med. Det behöver *inte* vara med för sista raden. Igen är det enklast att kopiera från någon.
 
@@ -55,6 +55,7 @@ Här är ett fullt exempel på som du kan utgå ifrån
     "img": "marham.jpg",
     "name": "Marcus Hammarberg",
     "desc": "Coach med agilt/lean fokus och stark koppling till det praktiska. .NET / JavaScript utvecklare i botten. Motto: Få agile att fungera i praktiken! Gift, 3 barn, bor i Indonesien. Känd från TV",
+    "phone" : "0768-1234567",
     "twitter": "marcusoftnet",
     "github": "marcusoftnet",
     "blog": "http://www.marcusoft.net",
